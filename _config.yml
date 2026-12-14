@@ -1,0 +1,19 @@
+title: RSE Techniques Catalogue
+description: Digital Research Techniques
+url: ""
+baseurl: ""
+markdown: kramdown
+collections:
+  techniques:
+    output: true
+    permalink: /techniques/:name/
+defaults:
+  - scope:
+      path: ""
+      type: techniques
+    values:
+      layout: technique
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock

@@ -1,0 +1,24 @@
+- id: testing
+  title: Testing
+  description: Build confidence that software behaves as expected.
+  question: Is your software correct?
+  colour: "#1f78d1"
+  background: "#eef5fc"
+- id: repro
+  title: Reproducibility
+  description: Make research results easier to recreate and verify.
+  question: Can others reproduce your results?
+  colour: "#2d8f4e"
+  background: "#eef8f1"
+- id: version
+  title: Version Control
+  description: Track changes and make collaboration easier.
+  question: Can others contribute changes easily?
+  colour: "#8a3fd1"
+  background: "#f4eefc"
+- id: automation
+  title: Automation
+  description: Reduce repetitive work and make workflows more reliable.
+  question: Do repetitive tasks consume significant time?
+  colour: "#e09022"
+  background: "#fcf5ea"

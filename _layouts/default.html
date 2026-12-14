@@ -1,0 +1,7 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{{ page.title | default: site.title | escape }}</title><link rel="stylesheet" href="{{ '/assets/css/styles.css' | relative_url }}"></head><body>
+<header><div class="header-top"><div class="logo">RSE</div><div><h1>RSE Techniques Catalogue</h1><p>Digital Research Techniques</p></div></div></header>
+<nav class="header-nav" aria-label="Main navigation"><a href="{{ '/#about' | relative_url }}">About</a><a href="{{ '/#contribute' | relative_url }}">Contribute</a><button type="button" id="categoriesBtn" aria-expanded="false" aria-controls="categoryMenu">Categories</button><button type="button" disabled class="search-placeholder">Search</button></nav>
+<div id="categoryMenu" class="category-menu hidden">{% for category in site.data.categories %}<a class="pill" style="background:{{ category.background }};border-bottom-color:{{ category.colour }}" href="{{ '/' | relative_url }}#{{ category.id }}">{{ category.title }}</a>{% endfor %}</div>
+{{ content }}
+<script src="{{ '/assets/js/app.js' | relative_url }}"></script></body></html>
