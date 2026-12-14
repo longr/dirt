@@ -4,6 +4,13 @@ categoriesBtn.addEventListener('click', () => {
   const hidden = categoryMenu.classList.toggle('hidden');
   categoriesBtn.setAttribute('aria-expanded', String(!hidden));
 });
+// Close the dropdown after a category is selected.
+categoryMenu.addEventListener('click', (event) => {
+  if (event.target.closest('a[href]')) {
+    categoryMenu.classList.add('hidden');
+    categoriesBtn.setAttribute('aria-expanded', 'false');
+  }
+});
 const flow = document.getElementById('flow');
 if (flow) {
   const qs = JSON.parse(document.getElementById('categories-data').textContent);

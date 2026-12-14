@@ -19,3 +19,7 @@ Unlike the earlier HTML prototype, the Jekyll source `index.html` cannot be open
 - Markdown body: longer technique information for the future reverse side. Currently displayed on a separate technique page.
 
 Templates are in `_layouts` and `_includes`. CSS and JS are in `assets`.
+
+## Logo
+
+Add your own image at `assets/images/dirt_logo.webp` (the file is not included). The header already references this exact path.
