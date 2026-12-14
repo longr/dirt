@@ -4,10 +4,8 @@ title: Git Basics
 category: version
 subtitle: Track your changes
 image: ""
-symbol: "⑂"
 intro: >
   Record and inspect changes to your research code.
-related: [pull-requests]
 ---
 
 ## Overview

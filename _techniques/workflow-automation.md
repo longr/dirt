@@ -4,10 +4,8 @@ title: Workflow Automation
 category: automation
 subtitle: Repeatable tasks
 image: ""
-symbol: "⚙"
 intro: >
   Run repeatable sequences of tasks with fewer manual steps.
-related: [continuous-integration]
 ---
 
 ## Overview

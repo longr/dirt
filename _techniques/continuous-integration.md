@@ -4,10 +4,8 @@ title: Continuous Integration
 category: automation
 subtitle: Automated checks
 image: ""
-symbol: "▶"
 intro: >
   Automatically run checks when code changes.
-related: [workflow-automation]
 ---
 
 ## Overview

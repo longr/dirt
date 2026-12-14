@@ -1,4 +1,4 @@
 ---
 layout: default
 ---
-<main class="technique-detail"><p><a href="{{ '/' | relative_url }}#{{ page.category }}">← Back to {{ page.category }}</a></p><h2>{{ page.title }}</h2><p>{{ page.subtitle }}</p><p>{{ page.intro }}</p><div class="technique-body">{{ content }}</div>{% if page.related %}<h3>Related techniques</h3><ul>{% for id in page.related %}{% assign related = site.techniques | where: 'slug', id | first %}{% if related %}<li><a href="{{ related.url | relative_url }}">{{ related.title }}</a></li>{% endif %}{% endfor %}</ul>{% endif %}</main>
+<main class="technique-detail"><p><a href="{{ '/' | relative_url }}#{{ page.category }}">← Back to {{ page.category }}</a></p><h2>{{ page.title }}</h2><p>{{ page.subtitle }}</p><p>{{ page.intro }}</p><div class="technique-body">{{ content }}</div></main>

@@ -4,10 +4,8 @@ title: Regression Testing
 category: testing
 subtitle: Detect unexpected changes
 image: ""
-symbol: "≡"
 intro: >
   Detect unexpected changes in software behaviour.
-related: [unit-testing]
 ---
 
 ## Overview

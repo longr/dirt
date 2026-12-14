@@ -4,10 +4,8 @@ title: Unit Testing
 category: testing
 subtitle: Testing individual components
 image: ""
-symbol: "✓"
 intro: >
   Check individual functions against expected results.
-related: [regression-testing]
 ---
 
 ## Overview

@@ -4,10 +4,8 @@ title: Reproducible Environments
 category: repro
 subtitle: Consistent execution
 image: ""
-symbol: "↻"
 intro: >
   Record dependencies and versions for consistent execution.
-related: []
 ---
 
 ## Overview

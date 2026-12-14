@@ -4,10 +4,8 @@ title: Research Notebooks
 category: repro
 subtitle: Executable documentation
 image: ""
-symbol: "▤"
 intro: >
   Combine executable analysis with explanation and outputs.
-related: []
 ---
 
 ## Overview

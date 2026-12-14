@@ -15,8 +15,7 @@ Unlike the earlier HTML prototype, the Jekyll source `index.html` cannot be open
 
 - `_data/categories.yml`: category order, title, description, question, and colours. The YAML order controls both category and decision-tree order.
 - `_techniques/*.md`: one technique per file. `category` must match a category `id`.
-- `image`: optional site-root-relative image path such as `/assets/images/unit-testing.png`; empty values use the `symbol` placeholder.
-- `related`: technique slugs (filenames without `.md`). These generate links on cards and detail pages.
+- `image`: optional site-root-relative image path such as `/assets/images/unit-testing.png`; empty values show a neutral image placeholder.
 - Markdown body: longer technique information for the future reverse side. Currently displayed on a separate technique page.
 
 Templates are in `_layouts` and `_includes`. CSS and JS are in `assets`.

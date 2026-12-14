@@ -4,10 +4,8 @@ title: Pull Requests
 category: version
 subtitle: Review contributions
 image: ""
-symbol: "⇄"
 intro: >
   Review and discuss contributions before merging.
-related: [git-basics]
 ---
 
 ## Overview
