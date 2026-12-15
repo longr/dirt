@@ -3,7 +3,7 @@ slug: git-basics
 title: Git Basics
 category: version
 subtitle: Track your changes
-image: ""
+image: "assets/images/git-basics.png"
 intro: >
   Record and inspect changes to your research code.
 ---

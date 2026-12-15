@@ -3,7 +3,7 @@ slug: reproducible-environments
 title: Reproducible Environments
 category: repro
 subtitle: Consistent execution
-image: ""
+image: "assets/images/reproducible-environments.png"
 intro: >
   Record dependencies and versions for consistent execution.
 ---

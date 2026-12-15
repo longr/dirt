@@ -3,7 +3,7 @@ slug: regression-testing
 title: Regression Testing
 category: testing
 subtitle: Detect unexpected changes
-image: ""
+image: "assets/images/regression-testing.png"
 intro: >
   Detect unexpected changes in software behaviour.
 ---

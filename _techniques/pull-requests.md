@@ -3,7 +3,7 @@ slug: pull-requests
 title: Pull Requests
 category: version
 subtitle: Review contributions
-image: ""
+image: "assets/images/git-pull-requests.png"
 intro: >
   Review and discuss contributions before merging.
 ---

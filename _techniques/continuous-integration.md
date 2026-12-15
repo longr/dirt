@@ -3,7 +3,7 @@ slug: continuous-integration
 title: Continuous Integration
 category: automation
 subtitle: Automated checks
-image: ""
+image: "assets/images/continuous-integration"
 intro: >
   Automatically run checks when code changes.
 ---

@@ -3,7 +3,7 @@ slug: workflow-automation
 title: Workflow Automation
 category: automation
 subtitle: Repeatable tasks
-image: ""
+image: "assets/images/workflow-automation.png"
 intro: >
   Run repeatable sequences of tasks with fewer manual steps.
 ---

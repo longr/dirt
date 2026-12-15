@@ -3,7 +3,7 @@ slug: research-notebooks
 title: Research Notebooks
 category: repro
 subtitle: Executable documentation
-image: ""
+image: "assets/images/research-notebooks.png"
 intro: >
   Combine executable analysis with explanation and outputs.
 ---
