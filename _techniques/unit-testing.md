@@ -3,7 +3,7 @@ slug: unit-testing
 title: Unit Testing
 category: testing
 subtitle: Testing individual components
-image: ""
+image: "assets/images/unit-testing.png"
 intro: >
   Check individual functions against expected results.
 ---
